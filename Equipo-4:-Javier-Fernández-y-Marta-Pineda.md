@@ -1,9 +1,9 @@
 Equipos:
 * Equipo 1: 
 * Equipo 2: 
-* Equipo 3: 
+* Equipo 3: Manuel Otero Barbasán y Claudia Teresa Heredia Ceballos
 * Equipo 4: Javier Fernández Castillo y Marta Pineda Gisbert
-* Equipo 5: 
+* Equipo 5: Ismael Mesa Zyout y Juan Quirós Portillo
 
 ## Nivel de acabado
 | Categoría                           | Nivel de Acabado | 1-10 |
