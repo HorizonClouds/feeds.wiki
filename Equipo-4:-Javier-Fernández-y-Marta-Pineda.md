@@ -60,7 +60,7 @@ Función: Recuperar un itinerario específico por userId.
 Función: Actualizar un itinerario existente por userId.
 
 #### Endpoints para PublicationsFeed
-Estos endpoints fueron descartados debido al abandono del equipo 2 durante el transcurso del proyecto. Los últimos días antes de la entrega trataron de hacer algo, pero insuficiente como para poder realizar la integración para recoger las publicaciones de su microservicio.
+Estos endpoints fueron descartados debido a que el equipo 2 entregó su microservicio completado el día de la entrega, lo que no dio lugar a realizar la integración.
 
 #### Características del microservicio
 (Endpoints en los que se aplica entre paréntesis)
@@ -125,7 +125,7 @@ Función: Recuperar el chat entre dos usuarios específicos.
 A continuación se muestra un diagrama que representa el funcionamiento del microservicio.
 ![chats-mic](https://github.com/user-attachments/assets/fda75cb7-5e54-4ee3-815a-f84d9ef7ef73)
 
-## Descripción de los Servicios Externos del Microservicio Feeds and Chats
+## Descripción de los microservicios comunes y comunicación entre microservicios
 
 Los microservicio Feeds y Chats interactúan con varios microservicios internos a la infraestructura que garantizan la modularidad y la escalabilidad. Estos servicios permiten ampliar sus funcionalidades y facilitar su integración en un ecosistema más amplio. Los servicios principales son:
 
@@ -143,6 +143,25 @@ Los microservicio Feeds y Chats interactúan con varios microservicios internos 
 A continuación se muestra un diagrama que representa la comunicación entre los microservicios comunes (Logger, Front-end y API-Gateway), los de otros equipos (Notifications y Itineraries) y los nuestros (Feeds y Chats).
 
 ![infrast](https://github.com/user-attachments/assets/cacea62b-a794-461e-9238-1d525555524a)
+
+## Descomposición en microservicios
+### Tabla de Microservicios
+
+| **Nombre del Microservicio** | **Puerto** | **Descripción**                           | **Pareja Asociada**          |
+|------------------------------|------------|-------------------------------------------|------------------------------|
+| API Gateway                  | 6900       | Punto de entrada a los microservicios.    | -                            |
+| Frontend                     | 6902       | Interfaz de usuario del sistema.          | -                            |
+| Logger                       | 6901       | Registro centralizado de eventos.         | -                            |
+| Feeds [link](https://github.com/HorizonClouds/feeds)                        | 6101       | Gestión de contenido y actualizaciones.   | Javier y Marta               |
+| Chats [link](https://github.com/HorizonClouds/chats)                       | 6103       | Sistema de mensajería en tiempo real.     | Javier y Marta               |
+| Users                        | 6201       | Gestión de usuarios y autenticación.      | José y Alex                  |
+| Analytics-Reports            | 6301       | Generación de reportes y análisis.        | Ismael y Juan                |
+| Notifications                | 6303       | Envío de notificaciones.                  | Ismael y Juan                |
+| Itineraries                  | 6401       | Gestión de itinerarios de viaje.          | Claudia y Manuel             |
+| Meteo                        | 6403       | Servicio de información meteorológica.    | Claudia y Manuel             |
+| Publications                 | 6501       | Gestión de publicaciones.                 | Luis y Antonio               |
+
+
 
 
 
