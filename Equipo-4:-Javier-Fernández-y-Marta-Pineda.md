@@ -145,7 +145,6 @@ A continuación se muestra un diagrama que representa la comunicación entre los
 ![infrast](https://github.com/user-attachments/assets/cacea62b-a794-461e-9238-1d525555524a)
 
 ## Descomposición en microservicios
-### Tabla de Microservicios
 
 | **Nombre del Microservicio** | **Puerto** | **Descripción**                           | **Pareja Asociada**          |
 |------------------------------|------------|-------------------------------------------|------------------------------|
