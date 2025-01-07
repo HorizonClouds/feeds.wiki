@@ -75,6 +75,8 @@ Estos endpoints fueron descartados debido al abandono del equipo 2 durante el tr
 - Pruebas de integración automatizadas con el microservicio itineraries (1, 5)
 - Uso de API Gateway con throttling y autenticación con JWT (*)
 - Sistema de comunicación asíncrono con cola de mensajes, microservicio llamado logger (*)
+- Documentación de API disponible con swagger (*)
+
 
 
 ### Chats
@@ -104,6 +106,7 @@ Función: Recuperar el chat entre dos usuarios específicos.
 - Pruebas de integración con base de datos y componentes (*)
 - Uso de API Gateway con throttling y autenticación con JWT (*)
 - Sistema de comunicación asíncrono con cola de mensajes, microservicio llamado logger (*)
+- Documentación de API disponible con swagger (*)
 
 
 
