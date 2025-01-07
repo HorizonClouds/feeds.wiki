@@ -62,6 +62,21 @@ Función: Actualizar un itinerario existente por userId.
 #### Endpoints para PublicationsFeed
 Estos endpoints fueron descartados debido al abandono del equipo 2 durante el transcurso del proyecto. Los últimos días antes de la entrega trataron de hacer algo, pero insuficiente como para poder realizar la integración para recoger las publicaciones de su microservicio.
 
+#### Características del microservicio
+(Endpoints en los que se aplica entre paréntesis)
+- Autenticación con JWT (1, 2, 3, 4, 5, 7, 8)
+- Uso de Throttling para gestionar la cantidad de peticiones entrantes (*)
+- Integración y conexión con la API de Itineraries de (Manuel y Claudia) para generar los itinerariesFeed (5, 7)
+- Uso de caché para no optimizar el acceso a los datos (5, 7)
+- Uso de Circuit Breakers para gestionar fallos en la conexión con la API externa (5, 7)
+- Uso de Rate Limit para gestionar y limitar el número de peticiones que se hacen hacia la API itineraries (5, 7)
+- Front-end con rutas y navegación integrado con el equipo (*)
+- Pruebas de integración con base de datos y componentes (*)
+- Pruebas de integración automatizadas con el microservicio itineraries (1, 5)
+- Uso de API Gateway con throttling y autenticación con JWT (*)
+- Sistema de comunicación asíncrono con cola de mensajes, microservicio llamado logger (*)
+
+
 ### Chats
 #### Descripción General
 El microservicio Chats API se encarga de gestionar la comunicación entre usuarios mediante mensajes y chats en la plataforma, asegurando una interacción fluida y eficiente. Ofrece funcionalidades para crear, consultar, actualizar y eliminar mensajes, además de recuperar conversaciones completas entre usuarios específicos. Este servicio permite manejar el estado de los mensajes, como "leído" o "no leído", y proporciona una experiencia segura gracias a la autenticación mediante JWT.
@@ -78,6 +93,17 @@ Función: Actualizar el estado de un mensaje.
 
 4. GET /chat/{writerUserId}/{receiverUserId}  
 Función: Recuperar el chat entre dos usuarios específicos.  
+
+#### Características del microservicio
+(Endpoints en los que se aplica entre paréntesis)
+- Autenticación con JWT (*)
+- Uso de Throttling para gestionar la cantidad de peticiones entrantes (*)
+- Front-end con rutas y navegación (*)
+- Implementación de feature toggle para activar y desactivar la funcionalidad de chat (1, 2, 3)
+- Front-end con rutas y navegación integrado con el equipo (*)
+- Pruebas de integración con base de datos y componentes (*)
+- Uso de API Gateway con throttling y autenticación con JWT (*)
+- Sistema de comunicación asíncrono con cola de mensajes, microservicio llamado logger (*)
 
 
 
