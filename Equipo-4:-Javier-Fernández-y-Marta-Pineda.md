@@ -84,8 +84,9 @@ Estos endpoints fueron descartados debido al abandono del equipo 2 durante el tr
 | **RI-F-002** | El modelo `ItinerariesFeed` debe almacenar los datos `userId` (identificador del usuario), `creationDate` (fecha de creación) e `itineraryList` (lista de itinerarios). |
 
 #### Diagrama UML del microservicio
-
-
+A continuación se muestra un diagrama 
+![feeds-mic](https://github.com/user-attachments/assets/4f200bbb-07f0-4f64-a902-dbec7d7e2f2b)
+que representa el funcionamiento del microservicio.
 
 ### Chats
 #### Descripción General
@@ -119,10 +120,11 @@ Función: Recuperar el chat entre dos usuarios específicos.
 #### Requisitos de Información del microservicio
 | Código      | Descripción                                                                                                                                |
 |-------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| **R-C-001** | El modelo `Message` debe almacenar los datos `_id` (identificador del mensaje), `writerUserId` (ID del usuario que envía el mensaje), `receiverUserId` (ID del usuario que recibe el mensaje), `messageContent` (contenido del mensaje), `shippingDate` (fecha de envío del mensaje) y `messageStatus` (estado del mensaje). |
+| **RI-C-001** | El modelo `Message` debe almacenar los datos `_id` (identificador del mensaje), `writerUserId` (ID del usuario que envía el mensaje), `receiverUserId` (ID del usuario que recibe el mensaje), `messageContent` (contenido del mensaje), `shippingDate` (fecha de envío del mensaje) y `messageStatus` (estado del mensaje). |
 
 #### Diagrama UML del microservicio
-
+A continuación se muestra un diagrama que representa el funcionamiento del microservicio.
+![chats-mic](https://github.com/user-attachments/assets/fda75cb7-5e54-4ee3-815a-f84d9ef7ef73)
 
 
 
