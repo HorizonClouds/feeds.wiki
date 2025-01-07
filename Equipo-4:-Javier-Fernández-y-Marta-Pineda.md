@@ -142,7 +142,7 @@ Los microservicio Feeds y Chats interactúan con varios microservicios internos 
 ### Diagrama de comunicación entre microservicios
 A continuación se muestra un diagrama que representa la comunicación entre los microservicios comunes (Logger, Front-end y API-Gateway), los de otros equipos (Notifications y Itineraries) y los nuestros (Feeds y Chats).
 
-![infrastructure](https://github.com/user-attachments/assets/e4dbaeea-17d9-4298-af6e-aaa41d8a9111)
+![infrast](https://github.com/user-attachments/assets/cacea62b-a794-461e-9238-1d525555524a)
 
 
 
