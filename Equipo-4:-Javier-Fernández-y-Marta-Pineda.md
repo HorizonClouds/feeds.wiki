@@ -26,7 +26,7 @@ Un espacio donde los usuarios comparten experiencias, fotografías y opiniones s
 Herramientas para diseñar itinerarios detallados, consultar climatología en tiempo real y fomentar la interacción social mediante comentarios y reseñas.
 
 **Equipo 4. Feeds y chat entre usuarios**
-Un sistema dinámico de recomendaciones que muestra contenido relevante como publicaciones e itinerarios, utilizando algoritmos basados preferencias. Además permite la interacción entre usuarios a través de un chat privado.
+Un sistema dinámico de recomendaciones que muestra contenido relevante como publicaciones e itinerarios, utilizando algoritmos basados en preferencias. Además permite la interacción entre usuarios a través de un chat privado.
 
 **Equipo 5. Análisis de Interacciones, Reportes y Notificaciones**
 Proporciona estadísticas sobre los usuario. Permite realizar reportes sobre a otros usuarios y tener una bandeja de notificaciones.
@@ -77,6 +77,14 @@ Estos endpoints fueron descartados debido al abandono del equipo 2 durante el tr
 - Sistema de comunicación asíncrono con cola de mensajes, microservicio llamado logger (*)
 - Documentación de API disponible con swagger (*)
 
+#### Requisitos de Información del microservicio
+| Código      | Descripción                                                                                                                              |
+|-------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| **RI-F-001** | El modelo `InterestFilter` debe almacenar los datos `userId` (identificador del usuario) y `categoryList` (lista de categorías de interés). |
+| **RI-F-002** | El modelo `ItinerariesFeed` debe almacenar los datos `userId` (identificador del usuario), `creationDate` (fecha de creación) e `itineraryList` (lista de itinerarios). |
+
+#### Diagrama UML del microservicio
+
 
 
 ### Chats
@@ -108,6 +116,12 @@ Función: Recuperar el chat entre dos usuarios específicos.
 - Sistema de comunicación asíncrono con cola de mensajes, microservicio llamado logger (*)
 - Documentación de API disponible con swagger (*)
 
+#### Requisitos de Información del microservicio
+| Código      | Descripción                                                                                                                                |
+|-------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| **R-C-001** | El modelo `Message` debe almacenar los datos `_id` (identificador del mensaje), `writerUserId` (ID del usuario que envía el mensaje), `receiverUserId` (ID del usuario que recibe el mensaje), `messageContent` (contenido del mensaje), `shippingDate` (fecha de envío del mensaje) y `messageStatus` (estado del mensaje). |
+
+#### Diagrama UML del microservicio
 
 
 
