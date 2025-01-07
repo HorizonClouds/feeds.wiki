@@ -84,9 +84,8 @@ Estos endpoints fueron descartados debido al abandono del equipo 2 durante el tr
 | **RI-F-002** | El modelo `ItinerariesFeed` debe almacenar los datos `userId` (identificador del usuario), `creationDate` (fecha de creación) e `itineraryList` (lista de itinerarios). |
 
 #### Diagrama UML del microservicio
-A continuación se muestra un diagrama 
-![feeds-mic](https://github.com/user-attachments/assets/4f200bbb-07f0-4f64-a902-dbec7d7e2f2b)
-que representa el funcionamiento del microservicio.
+A continuación se muestra un diagrama que representa el funcionamiento del microservicio.
+![feedsmic](https://github.com/user-attachments/assets/f0aaca74-f7bd-496c-accc-2d33117b9fca)
 
 ### Chats
 #### Descripción General
