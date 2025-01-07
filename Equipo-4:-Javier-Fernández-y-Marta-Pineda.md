@@ -136,7 +136,13 @@ Los microservicio Feeds y Chats interactúan con varios microservicios internos 
 - Sistema de comunicación asíncrono con cola de mensajes utilizando Kafka.
 - Sirve como punto común de logs de todos los microservicios.
 
-## 3. Front-end:
+### 3. Front-end:
 - Interfaz de usuario en React con Vite para consumir las APIs de los microservicios.
+
+### Diagrama de comunicación entre microservicios
+A continuación se muestra un diagrama que representa la comunicación entre los microservicios comunes (Logger, Front-end y API-Gateway), los de otros equipos (Notifications y Itineraries) y los nuestros (Feeds y Chats).
+
+![infrastructure](https://github.com/user-attachments/assets/e4dbaeea-17d9-4298-af6e-aaa41d8a9111)
+
 
 
