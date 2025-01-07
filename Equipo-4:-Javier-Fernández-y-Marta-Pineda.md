@@ -125,5 +125,18 @@ Función: Recuperar el chat entre dos usuarios específicos.
 A continuación se muestra un diagrama que representa el funcionamiento del microservicio.
 ![chats-mic](https://github.com/user-attachments/assets/fda75cb7-5e54-4ee3-815a-f84d9ef7ef73)
 
+## Descripción de los Servicios Externos del Microservicio Feeds and Chats
+
+Los microservicio Feeds y Chats interactúan con varios microservicios internos a la infraestructura que garantizan la modularidad y la escalabilidad. Estos servicios permiten ampliar sus funcionalidades y facilitar su integración en un ecosistema más amplio. Los servicios principales son:
+
+### 1. API Gateway:
+- Sirve como un único punto de acceso a todos los microservicios de la infraestructura.
+
+### 2. Logger:
+- Sistema de comunicación asíncrono con cola de mensajes utilizando Kafka.
+- Sirve como punto común de logs de todos los microservicios.
+
+## 3. Front-end:
+- Interfaz de usuario en React con Vite para consumir las APIs de los microservicios.
 
 
