@@ -232,5 +232,17 @@ Nota: en el throttling la librería se llama rateLimit pero actúa con un thrott
 | Aplicación básica         | ✅            | Mostrado previamente    |
 | 3 Microservicios avanzados | ✅            | Mostrado previamente    |
 
+### Hasta 9 puntos
+
+| **Criterio**                                   | **Cumplido** | **Evidencia**           |
+|-----------------------------------------------|--------------|-------------------------|
+| 20 pruebas implementadas (escenarios positivos y negativos) | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/tree/main/test) [CHATS](https://github.com/HorizonClouds/chats/tree/main/test)                 |
+| API-REST con OpenAPI                          | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/api/oas.yaml) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/api/oas.yaml)                     |
+| 5 Microservicios avanzados                    | ✅            | Mostrado previamente    |
+| 3 Aplicaciones avanzadas                      | ✅            | Mostrado previamente    |
+
+Nota: 54 tests en total entre casos positivos y negativos, de componente e integración. Además de 8 test de integracicón con microservicios en [FEEDS](https://github.com/HorizonClouds/horizon-infrastructure/blob/main/docker-horizon/tests/feeds-itinerary.test.js).
+
+
 
 
