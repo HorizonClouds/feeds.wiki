@@ -219,8 +219,8 @@ Nota: en el throttling la librería se llama rateLimit pero actúa con un thrott
 
 | **Criterio**                       | **Cumplido** | **Evidencia**                   |
 |------------------------------------|--------------|----------------------------------|
-| Microservicio básico               | ✅            | Microservicio básico            |
-| CA de la aplicación                | ✅            | Customer Agreement              |
+| Microservicio básico               | ✅            | Cumplido (mostrado anteriormente)            |
+| CA de la aplicación                | ✅            | Cumplido (mostrado anteriormente)              |
 | Doc de Resumen del microservicio   | ✅            | Wiki                            |
 | Vídeo del microservicio o app funcionando |              |                                  |
 | Presentación                       | ✅            | Presentación                    |
