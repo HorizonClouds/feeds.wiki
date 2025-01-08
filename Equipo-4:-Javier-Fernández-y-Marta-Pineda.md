@@ -213,7 +213,7 @@ Nota: en el throttling la librería se llama rateLimit pero actúa con un thrott
 | Pruebas de integración entre microservicios en CI/CD       |  ✅            | [FEEDS](https://github.com/HorizonClouds/horizon-infrastructure/blob/main/docker-horizon/tests/feeds-itinerary.test.js)                                           |
 | Uso de un API Gateway avanzado                             | ✅            | [API Gateway](https://github.com/HorizonClouds/api-gateway)                                |
 | Sistema de comunicación asíncrona                          | ✅            | [Logger](https://github.com/HorizonClouds/logger)                                 |
-| Mecanismo de deshacer transacciones distribuidas           |             |          |
+| Mecanismo de deshacer transacciones distribuidas           |   [ ]          |          |
 
 ### Hasta 5 puntos
 
