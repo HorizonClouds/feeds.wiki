@@ -188,6 +188,8 @@ A continuación se muestra un diagrama que representa la comunicación entre los
 | Pruebas de componente                       | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/test/component/itinerariesFeed.test.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/test/component/message.test.js)                   |
 | Pruebas de integración con la BDD           | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/test/integration/itinerariesFeed.test.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/test/integration/message.test.js)                   |
 
+Nota: la estrategia de ramas que se ha seguido ha sido una rama develop para desarrollo y main para versión de producción en los repositorios del equipo, ya que aumentar la ramificación no era muy útil teniendo en cuenta el tamaño reducido del equipo. Sin embargo, en el repositorio de front-end común hemos trabajado por ramas debido a que cada pareja debía implementar su parte.
+
 ### Microservicio Avanzado
 
 | **Característica**                          | **Cumplido** | **Evidencia**                  |
