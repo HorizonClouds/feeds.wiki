@@ -243,6 +243,15 @@ Nota: en el throttling la librería se llama rateLimit pero actúa con un thrott
 
 Nota: 54 tests en total entre casos positivos y negativos, de componente e integración. Además de 8 test de integracicón con microservicios en [FEEDS](https://github.com/HorizonClouds/horizon-infrastructure/blob/main/docker-horizon/tests/feeds-itinerary.test.js).
 
+### Hasta 10 puntos
+
+| **Criterio**               | **Cumplido** | **Evidencia**           |
+|----------------------------|--------------|-------------------------|
+| Feature toggles            | ✅            | Check Plan, Addons and Role [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/middlewares/authMiddelwares.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/middlewares/authMiddelwares.js) [FUNCIONALIDAD RESTRINGIDA](https://github.com/HorizonClouds/chats/blob/main/src/routes/messageRoute.js)     |
+| 6 Microservicios avanzados | ✅            | Mostrado previamente    |
+| 4 Aplicaciones avanzadas   | ✅            | Mostrado previamente    |
+
+Nota: Cuando un usuario realiza una petición al microservicio es necesario un token. Dicho token se consigue al hacer un login en el microservicio de usuarios. El token encripta la información sobre el rol del usuario, el plan de precio y los addons que tiene. Cuando la petición llega al microservicio el token se desencripta y se comprueba a través de un middleware si el usuario puede acceder a la funcionalidad. 
 
 
 
