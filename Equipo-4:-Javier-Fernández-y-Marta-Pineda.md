@@ -53,8 +53,7 @@ Proporciona estadísticas sobre los usuario. Permite realizar reportes sobre a o
 
 
 ## Customer Agreement
-TODO
-
+En este enlace se puede encontrar en CA de la aplicación: [link](https://github.com/HorizonClouds/horizon-infrastructure/wiki/Customer-Agreement-Horizon)
 ## Descripción de las APIs Rest del equipo 3
 ### Feeds
 #### Descripción General
