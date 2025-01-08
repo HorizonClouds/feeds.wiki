@@ -126,6 +126,7 @@ Función: Recuperar el chat entre dos usuarios específicos.
 #### Características del microservicio
 (Endpoints en los que se aplica entre paréntesis)
 - Autenticación con JWT (*)
+- Integración y conexión con la API de Notifications de (Ismael y Juan) para generar notificaciones al crear un mensaje(1)
 - Uso de Throttling para gestionar la cantidad de peticiones entrantes (*)
 - Front-end con rutas y navegación (*)
 - Implementación de feature toggle para activar y desactivar la funcionalidad de chat (1, 2, 3)
