@@ -47,6 +47,9 @@ Proporciona estadísticas sobre los usuario. Permite realizar reportes sobre a o
 | Meteo                        | 6403       | Servicio de información meteorológica.    | Claudia y Manuel             |
 | Publications                 | 6501       | Gestión de publicaciones.                 | Luis y Antonio               |
 
+## Customer Agreement
+TODO
+
 ## Descripción de las APIs Rest del equipo 3
 ### Feeds
 #### Descripción General
@@ -159,6 +162,28 @@ Los microservicio Feeds y Chats interactúan con varios microservicios internos 
 A continuación se muestra un diagrama que representa la comunicación entre los microservicios comunes (Logger, Front-end y API-Gateway), los de otros equipos (Notifications y Itineraries) y los nuestros (Feeds y Chats).
 
 ![infrast](https://github.com/user-attachments/assets/cacea62b-a794-461e-9238-1d525555524a)
+
+## Justificación de los microservicios
+### Microservicio Básico
+
+| **Criterio**                                | **Cumplido** | **Evidencia**            |
+|---------------------------------------------|--------------|---------------------------|
+| API REST: GET, POST, PUT y DELETE           | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/api/oas.yaml) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/api/oas.yaml)|
+| Autenticación                               | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/middlewares/authMiddelwares.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/middlewares/authMiddelwares.js)|
+| Frontend                                    | ✅            | Captura de una vista al final      |
+| Desplegado y accesible                      | ✅            | AÑADIR ENLACE TODO                    |
+| Versionado                                  | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/api/oas.yaml) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/api/oas.yaml)                   |
+| Documentación de la API                     | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/api/oas.yaml) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/api/oas.yaml)                       |
+| MongoDB                                     | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/connection.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/connection.js)   |
+| Validación de los datos                     | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/models/itinerariesFeedModel.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/models/messageModel.js)                |
+| GitFlow                                     | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/tree/develop) [CHATS](https://github.com/HorizonClouds/chats/tree/develop)   |
+| GitHub Actions                              | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/actions) [CHATS](https://github.com/HorizonClouds/chats/actions)     |
+| Dockerfile                                      | ✅            | [FEEDS](https://hub.docker.com/r/javifdez7/horizon-feeds/tags) [CHATS](https://hub.docker.com/repository/docker/javifdez7/horizon-chats/tags)   |
+| Pruebas de componente                       | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/test/component/itinerariesFeed.test.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/test/component/message.test.js)                   |
+| Pruebas de integración con la BDD           | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/test/integration/itinerariesFeed.test.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/test/integration/message.test.js)                   |
+
+
+
 
 
 
