@@ -225,6 +225,12 @@ Nota: en el throttling la librería se llama rateLimit pero actúa con un thrott
 | Vídeo del microservicio o app funcionando |              |    TODO                              |
 | Presentación                       | ✅            | [Presentación](https://www.canva.com/design/DAGbikq7J2k/sG3Sp1NZHK1IK3zs97TgWg/view?utm_content=DAGbikq7J2k&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6306a098e4)                    |
 
+### Hasta 7 puntos
+
+| **Criterio**              | **Cumplido** | **Evidencia**           |
+|---------------------------|--------------|-------------------------|
+| Aplicación básica         | ✅            | Mostrado previamente    |
+| 3 Microservicios avanzados | ✅            | Mostrado previamente    |
 
 
 
