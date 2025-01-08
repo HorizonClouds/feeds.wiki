@@ -182,9 +182,48 @@ A continuación se muestra un diagrama que representa la comunicación entre los
 | Pruebas de componente                       | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/test/component/itinerariesFeed.test.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/test/component/message.test.js)                   |
 | Pruebas de integración con la BDD           | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/test/integration/itinerariesFeed.test.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/test/integration/message.test.js)                   |
 
+### Microservicio Avanzado
 
+| **Característica**                          | **Cumplido** | **Evidencia**                  |
+|---------------------------------------------|--------------|---------------------------------|
+| Frontend con rutas y navegación             | ✅            | Captura de una vista al final          |
+| Pruebas en interfaz de usuario              | [ ]           |                                 |
+| Materialized view para otros microservicios | [ ]            |                  |
+| Cachés u optimización de acceso a datos     | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/services/cacheService.js)                          |
+| Consumo de API externa                      | [ ]            |                 |
+| Autenticación JWT                           | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/middlewares/authMiddelwares.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/middlewares/authMiddelwares.js)                     |
+| Circuit breaker                             | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/utils/circuitBreaker.js)                 |
+| Serverless adicional                        | [ ]           |                                 |
+| Gestión de capacidad (throttling)  | ✅           |  [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/app.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/app.js)                               |
+| Adicional: Rate limiter  | ✅           |  [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/utils/rateLimiter.js)                               |
 
+Nota: en el throttling la librería se llama rateLimit pero actúa con un throttling al actuar como middleware para las peticiones que entran hacia el microservicio
 
+### Aplicación Básica
+
+| **Criterio**                               | **Cumplido** | **Evidencia**                 |
+|--------------------------------------------|--------------|--------------------------------|
+| Integración completa entre microservicios  | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/services/itinerariesService.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/utils/notificationProducer.js)                               |
+
+### Aplicación Avanzada
+
+| **Criterio**                                               | **Cumplido** | **Evidencia**                              |
+|------------------------------------------------------------|--------------|--------------------------------------------|
+| Frontend común que integre los frontends de microservicios | ✅            | AÑADIR ENLACE TODO                                   |
+| Pruebas de integración entre microservicios en CI/CD       |  ✅            | [FEEDS](https://github.com/HorizonClouds/horizon-infrastructure/blob/main/docker-horizon/tests/feeds-itinerary.test.js)                                           |
+| Uso de un API Gateway avanzado                             | ✅            | [API Gateway](https://github.com/HorizonClouds/api-gateway)                                |
+| Sistema de comunicación asíncrona                          | ✅            | [Logger](https://github.com/HorizonClouds/logger)                                 |
+| Mecanismo de deshacer transacciones distribuidas           |             |          |
+
+### Hasta 5 puntos
+
+| **Criterio**                       | **Cumplido** | **Evidencia**                   |
+|------------------------------------|--------------|----------------------------------|
+| Microservicio básico               | ✅            | Microservicio básico            |
+| CA de la aplicación                | ✅            | Customer Agreement              |
+| Doc de Resumen del microservicio   | ✅            | Wiki                            |
+| Vídeo del microservicio o app funcionando |              |                                  |
+| Presentación                       | ✅            | Presentación                    |
 
 
 
