@@ -220,7 +220,7 @@ Nota: en el throttling la librería se llama rateLimit pero actúa con un thrott
 | **Criterio**                       | **Cumplido** | **Evidencia**                   |
 |------------------------------------|--------------|----------------------------------|
 | Microservicio básico               | ✅            | Cumplido (mostrado anteriormente)            |
-| CA de la aplicación                | ✅            | Cumplido (mostrado anteriormente)              |
+| CA de la aplicación                | ✅            | [CA](https://github.com/HorizonClouds/feeds/wiki/Equipo-4:-Javier-Fernández-y-Marta-Pineda#customer-agreement)              |
 | Doc de Resumen del microservicio   | ✅            | Wiki                            |
 | Vídeo del microservicio o app funcionando |              |                                  |
 | Presentación                       | ✅            | Presentación                    |
