@@ -1,6 +1,6 @@
 Equipos:
-* Equipo 1: 
-* Equipo 2: 
+* Equipo 1: José Antonio Media García y Alex García Lanero
+* Equipo 2: Antonio Cabrero García y Luis Alfonso de Alarcón Roldán
 * Equipo 3: Manuel Otero Barbasán y Claudia Teresa Heredia Ceballos
 * Equipo 4: Javier Fernández Castillo y Marta Pineda Gisbert
 * Equipo 5: Ismael Mesa Zyout y Juan Quirós Portillo
