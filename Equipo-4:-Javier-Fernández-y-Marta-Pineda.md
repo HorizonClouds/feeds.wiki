@@ -222,9 +222,9 @@ Nota: en el throttling la librería se llama rateLimit pero actúa con un thrott
 | Microservicio básico               | ✅            | [Cumplido](https://github.com/HorizonClouds/feeds/wiki/Equipo-4:-Javier-Fernández-y-Marta-Pineda#microservicio-básico)           |
 | CA de la aplicación                | ✅            | [CA](https://github.com/HorizonClouds/feeds/wiki/Equipo-4:-Javier-Fernández-y-Marta-Pineda#customer-agreement)              |
 | Documentación del equipo | ✅            | [Wiki](https://github.com/HorizonClouds/feeds/wiki/Equipo-4:-Javier-Fernández-y-Marta-Pineda)                            |
-| Clockify |              |  [ENLACE](https://app.clockify.me/shared/677dfb67060a2a4e14186ff2)  |
+| Clockify |    ✅          |  [ENLACE](https://app.clockify.me/shared/677dfb67060a2a4e14186ff2)  |
 
-| Vídeo del microservicio o app funcionando |              |    TODO                              |
+| Vídeo del microservicio o app funcionando |   ✅           |    TODO                              |
 | Presentación                       | ✅            | [Presentación](https://www.canva.com/design/DAGbikq7J2k/sG3Sp1NZHK1IK3zs97TgWg/view?utm_content=DAGbikq7J2k&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6306a098e4)                    |
 
 
