@@ -243,7 +243,7 @@ Nota: en el throttling la librería se llama rateLimit pero actúa con un thrott
 | 5 Microservicios avanzados                    | ✅            | Mostrado previamente    |
 | 3 Aplicaciones avanzadas                      | ✅            | Mostrado previamente    |
 
-Nota: 54 tests en total entre casos positivos y negativos, de componente e integración. Además de 8 test de integracicón con microservicios en [FEEDS](https://github.com/HorizonClouds/horizon-infrastructure/blob/main/docker-horizon/tests/feeds-itinerary.test.js).
+Nota: 54 tests en total entre casos positivos y negativos, de componente e integración. Además de 8 test de integración con microservicios en [FEEDS](https://github.com/HorizonClouds/horizon-infrastructure/blob/main/docker-horizon/tests/feeds-itinerary.test.js).
 
 ### Hasta 10 puntos
 
