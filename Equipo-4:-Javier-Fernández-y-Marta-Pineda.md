@@ -31,6 +31,22 @@ Un sistema dinámico de recomendaciones que muestra contenido relevante como pub
 **Equipo 5. Análisis de Interacciones, Reportes y Notificaciones**
 Proporciona estadísticas sobre los usuario. Permite realizar reportes sobre a otros usuarios y tener una bandeja de notificaciones.
 
+## Descomposición en microservicios
+
+| **Nombre del Microservicio** | **Puerto** | **Descripción**                           | **Pareja Asociada**          |
+|------------------------------|------------|-------------------------------------------|------------------------------|
+| API Gateway                  | 6900       | Punto de entrada a los microservicios.    | -                            |
+| Frontend                     | 6902       | Interfaz de usuario del sistema.          | -                            |
+| Logger                       | 6901       | Registro centralizado de eventos.         | -                            |
+| Feeds [link](https://github.com/HorizonClouds/feeds)                        | 6101       | Gestión de contenido y actualizaciones.   | Javier y Marta               |
+| Chats [link](https://github.com/HorizonClouds/chats)                       | 6103       | Sistema de mensajería en tiempo real.     | Javier y Marta               |
+| Users                        | 6201       | Gestión de usuarios y autenticación.      | José y Alex                  |
+| Analytics-Reports            | 6301       | Generación de reportes y análisis.        | Ismael y Juan                |
+| Notifications                | 6303       | Envío de notificaciones.                  | Ismael y Juan                |
+| Itineraries                  | 6401       | Gestión de itinerarios de viaje.          | Claudia y Manuel             |
+| Meteo                        | 6403       | Servicio de información meteorológica.    | Claudia y Manuel             |
+| Publications                 | 6501       | Gestión de publicaciones.                 | Luis y Antonio               |
+
 ## Descripción de las APIs Rest del equipo 3
 ### Feeds
 #### Descripción General
@@ -143,22 +159,6 @@ Los microservicio Feeds y Chats interactúan con varios microservicios internos 
 A continuación se muestra un diagrama que representa la comunicación entre los microservicios comunes (Logger, Front-end y API-Gateway), los de otros equipos (Notifications y Itineraries) y los nuestros (Feeds y Chats).
 
 ![infrast](https://github.com/user-attachments/assets/cacea62b-a794-461e-9238-1d525555524a)
-
-## Descomposición en microservicios
-
-| **Nombre del Microservicio** | **Puerto** | **Descripción**                           | **Pareja Asociada**          |
-|------------------------------|------------|-------------------------------------------|------------------------------|
-| API Gateway                  | 6900       | Punto de entrada a los microservicios.    | -                            |
-| Frontend                     | 6902       | Interfaz de usuario del sistema.          | -                            |
-| Logger                       | 6901       | Registro centralizado de eventos.         | -                            |
-| Feeds [link](https://github.com/HorizonClouds/feeds)                        | 6101       | Gestión de contenido y actualizaciones.   | Javier y Marta               |
-| Chats [link](https://github.com/HorizonClouds/chats)                       | 6103       | Sistema de mensajería en tiempo real.     | Javier y Marta               |
-| Users                        | 6201       | Gestión de usuarios y autenticación.      | José y Alex                  |
-| Analytics-Reports            | 6301       | Generación de reportes y análisis.        | Ismael y Juan                |
-| Notifications                | 6303       | Envío de notificaciones.                  | Ismael y Juan                |
-| Itineraries                  | 6401       | Gestión de itinerarios de viaje.          | Claudia y Manuel             |
-| Meteo                        | 6403       | Servicio de información meteorológica.    | Claudia y Manuel             |
-| Publications                 | 6501       | Gestión de publicaciones.                 | Luis y Antonio               |
 
 
 
