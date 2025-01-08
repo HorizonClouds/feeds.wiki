@@ -47,6 +47,11 @@ Proporciona estadísticas sobre los usuario. Permite realizar reportes sobre a o
 | Meteo                        | 6403       | Servicio de información meteorológica.    | Claudia y Manuel             |
 | Publications                 | 6501       | Gestión de publicaciones.                 | Luis y Antonio               |
 
+## Diagrama de arquitectura de la infraestructura
+![INFRAS drawio](https://github.com/user-attachments/assets/8e051b79-3397-44a2-9c66-e87f5c73fa5e)
+
+
+
 ## Customer Agreement
 TODO
 
