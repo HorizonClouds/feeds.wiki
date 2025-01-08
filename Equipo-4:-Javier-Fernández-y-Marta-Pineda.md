@@ -256,10 +256,6 @@ Nota: 54 tests en total entre casos positivos y negativos, de componente e integ
 
 Nota: Cuando un usuario realiza una petición al microservicio es necesario un token. Dicho token se consigue al hacer un login en el microservicio de usuarios. El token encripta la información sobre el rol del usuario, el plan de precio y los addons que tiene. Cuando la petición llega al microservicio el token se desencripta y se comprueba a través de un middleware si el usuario puede acceder a la funcionalidad. 
 
-## Clockify
-
-## Enlace al vídeo
-
 ## Capturas del Front-end
 
 
