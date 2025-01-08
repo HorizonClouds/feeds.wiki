@@ -170,7 +170,7 @@ A continuación se muestra un diagrama que representa la comunicación entre los
 |---------------------------------------------|--------------|---------------------------|
 | API REST: GET, POST, PUT y DELETE           | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/api/oas.yaml) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/api/oas.yaml)|
 | Autenticación                               | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/middlewares/authMiddelwares.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/middlewares/authMiddelwares.js)|
-| Frontend                                    | ✅            | Captura de una vista al final      |
+| Frontend                                    | ✅            | [CAPTURAS AL FINAL](https://github.com/HorizonClouds/feeds/wiki/Equipo-4:-Javier-Fernández-y-Marta-Pineda#capturas-del-front-end)      |
 | Desplegado y accesible                      | ✅            | AÑADIR ENLACE TODO                    |
 | Versionado                                  | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/api/oas.yaml) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/api/oas.yaml)                   |
 | Documentación de la API                     | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/api/oas.yaml) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/api/oas.yaml)                       |
@@ -186,7 +186,7 @@ A continuación se muestra un diagrama que representa la comunicación entre los
 
 | **Característica**                          | **Cumplido** | **Evidencia**                  |
 |---------------------------------------------|--------------|---------------------------------|
-| Frontend con rutas y navegación             | ✅            | Captura de una vista al final          |
+| Frontend con rutas y navegación             | ✅            | [CAPTURAS AL FINAL](https://github.com/HorizonClouds/feeds/wiki/Equipo-4:-Javier-Fernández-y-Marta-Pineda#capturas-del-front-end)          |
 | Pruebas en interfaz de usuario              | [ ]           |                                 |
 | Materialized view para otros microservicios | [ ]            |                  |
 | Cachés u optimización de acceso a datos     | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/services/cacheService.js)                          |
