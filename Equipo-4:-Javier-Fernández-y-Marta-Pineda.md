@@ -216,7 +216,7 @@ Nota: en el throttling la librería se llama rateLimit pero actúa con un thrott
 
 | **Criterio**                                               | **Cumplido** | **Evidencia**                              |
 |------------------------------------------------------------|--------------|--------------------------------------------|
-| Frontend común que integre los frontends de microservicios | ✅            | [FRONTEND](http://48.217.134.54:6900/api/v1/frontend/)                                   |
+| Frontend común que integre los frontends de microservicios | ✅            | [FRONTEND](https://github.com/HorizonClouds/horizon-frontend)                                   |
 | Pruebas de integración entre microservicios en CI/CD       |  ✅            | [FEEDS](https://github.com/HorizonClouds/horizon-infrastructure/blob/main/docker-horizon/tests/feeds-itinerary.test.js)                                           |
 | Uso de un API Gateway avanzado                             | ✅            | [API Gateway](https://github.com/HorizonClouds/api-gateway)                                |
 | Sistema de comunicación asíncrona                          | ✅            | [Logger](https://github.com/HorizonClouds/logger)                                 |
