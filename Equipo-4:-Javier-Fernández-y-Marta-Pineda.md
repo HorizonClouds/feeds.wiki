@@ -176,7 +176,7 @@ A continuación se muestra un diagrama que representa la comunicación entre los
 | API REST: GET, POST, PUT y DELETE           | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/api/oas.yaml) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/api/oas.yaml)|
 | Autenticación                               | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/middlewares/authMiddelwares.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/middlewares/authMiddelwares.js)|
 | Frontend                                    | ✅            | [CAPTURAS AL FINAL](https://github.com/HorizonClouds/feeds/wiki/Equipo-4:-Javier-Fernández-y-Marta-Pineda#capturas-del-front-end)      |
-| Desplegado y accesible                      | ✅            | AÑADIR ENLACE TODO                    |
+| Desplegado y accesible                      | ✅            | [DESPLIEGUE](http://48.217.134.54:6900/api/v1/frontend/)                    |
 | Versionado                                  | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/api/oas.yaml) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/api/oas.yaml)                   |
 | Documentación de la API                     | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/api/oas.yaml) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/api/oas.yaml)                       |
 | MongoDB                                     | ✅            | [FEEDS](https://github.com/HorizonClouds/feeds/blob/main/src/connection.js) [CHATS](https://github.com/HorizonClouds/chats/blob/main/src/connection.js)   |
@@ -216,7 +216,7 @@ Nota: en el throttling la librería se llama rateLimit pero actúa con un thrott
 
 | **Criterio**                                               | **Cumplido** | **Evidencia**                              |
 |------------------------------------------------------------|--------------|--------------------------------------------|
-| Frontend común que integre los frontends de microservicios | ✅            | AÑADIR ENLACE TODO                                   |
+| Frontend común que integre los frontends de microservicios | ✅            | [FRONTEND](http://48.217.134.54:6900/api/v1/frontend/)                                   |
 | Pruebas de integración entre microservicios en CI/CD       |  ✅            | [FEEDS](https://github.com/HorizonClouds/horizon-infrastructure/blob/main/docker-horizon/tests/feeds-itinerary.test.js)                                           |
 | Uso de un API Gateway avanzado                             | ✅            | [API Gateway](https://github.com/HorizonClouds/api-gateway)                                |
 | Sistema de comunicación asíncrona                          | ✅            | [Logger](https://github.com/HorizonClouds/logger)                                 |
@@ -268,4 +268,6 @@ Nota: Cuando un usuario realiza una petición al microservicio es necesario un t
 ![image](https://github.com/user-attachments/assets/e0ca03de-b95d-4dd9-947c-7762003365e6)
 ![image](https://github.com/user-attachments/assets/0b2b6ae6-8ef2-4c15-b903-7c67ee585f90)
 
-
+## Capturas del despliegue
+![image](https://github.com/user-attachments/assets/fa151384-bfae-4078-a781-00c7bcdadb94)
+![image](https://github.com/user-attachments/assets/dde8d444-13b4-4d4e-bfba-5b0a45402713)
